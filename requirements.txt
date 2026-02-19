@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scikit-learn
+tensorflow
+tqdm
+matplotlib
+pillow
+openai
+python-dotenv
